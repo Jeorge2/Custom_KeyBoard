@@ -12,3 +12,10 @@ I looked up how the switches and PCB interact so that I can better understand ho
 ![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDUwMSwicHVyIjoiYmxvYl9pZCJ9fQ==--b3238587ab511fdab2c1dbe7ef34ba9d04155f8d/image.png)
   
 
+## 10/25/2025 - Worked on Schematic and PCB  
+
+I worked a bunch on the finicky PCB but I still have a bunch of desgin rule errors that I have to go through and fix, but otherwise, the PCB is getting close to done! I also spent some time looking for solutions for both the keycaps and switches at reasonable prices.
+
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTQ0NiwicHVyIjoiYmxvYl9pZCJ9fQ==--e2b2a779fc4ddfd8fd6f1ddc9f3664735bfcfc6c/image.png)
+  
+

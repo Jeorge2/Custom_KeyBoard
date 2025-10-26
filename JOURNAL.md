@@ -19,3 +19,9 @@ I worked a bunch on the finicky PCB but I still have a bunch of desgin rule erro
 ![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTQ0NiwicHVyIjoiYmxvYl9pZCJ9fQ==--e2b2a779fc4ddfd8fd6f1ddc9f3664735bfcfc6c/image.png)
   
 
+## 10/26/2025 - Some errors fixed and diodes attached  
+
+I fixed some of the issues plaguing the PCB and I also added in wires connecting the diodes to the pads of the switches, I haven't finished the wiring up yet, and I'm also considering changing the module I'm using to a cheaper version with seperate battery management.
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTczMywicHVyIjoiYmxvYl9pZCJ9fQ==--87b8c7a6cddd2bb1494ef63c66e6d242010eba54/image.png)
+  
+
